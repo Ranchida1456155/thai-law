@@ -1,0 +1,24 @@
+{
+  "record_id": "TH-COURT-YYYY-NNNNN",
+  "court": "ชื่อศาล",
+  "decision_type": "judgment",
+  "case_number": null,
+  "black_case_number": null,
+  "red_case_number": null,
+  "decision_number": null,
+  "year_be": null,
+  "decision_date": null,
+  "subject_tags": [],
+  "statutes_cited": [],
+  "summary_th": null,
+  "source": {
+    "publisher": "หน่วยงาน/ศาลผู้เผยแพร่",
+    "url": "https://example.go.th/decision",
+    "accessed_at": "YYYY-MM-DD",
+    "source_type": "court_official",
+    "document_checksum_sha256": null
+  },
+  "publication_status": "unknown",
+  "text_verified": false,
+  "verification_notes": "ตรวจสอบการเผยแพร่และการปกปิดข้อมูลส่วนบุคคลก่อนนำเข้า"
+}
