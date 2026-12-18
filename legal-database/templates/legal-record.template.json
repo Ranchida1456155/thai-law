@@ -1,0 +1,28 @@
+{
+  "record_id": "TH-LAW-YYYY-NNNNN",
+  "title_th": "ชื่อกฎหมายตามเอกสารทางการ",
+  "title_en": null,
+  "instrument_type": "act",
+  "number": null,
+  "year_be": null,
+  "promulgation_date": null,
+  "effective_date": null,
+  "repeal_date": null,
+  "status": "unknown",
+  "subject_tags": [],
+  "amends": [],
+  "amended_by": [],
+  "repeals": [],
+  "source": {
+    "publisher": "หน่วยงานผู้เผยแพร่",
+    "url": "https://example.go.th/document",
+    "accessed_at": "YYYY-MM-DD",
+    "source_type": "official_gazette",
+    "document_checksum_sha256": null,
+    "notes": null
+  },
+  "text_format": "pdf",
+  "text_verified": false,
+  "last_verified_at": null,
+  "verification_notes": "ต้องตรวจสอบข้อมูลและฉบับแก้ไขเพิ่มเติมก่อนใช้อ้างอิง"
+}
