@@ -1,0 +1,20 @@
+category_id,category_th,category_en,description
+constitutional,รัฐธรรมนูญและกฎหมายมหาชน,Constitutional and Public Law,รัฐธรรมนูญ กฎหมายประกอบรัฐธรรมนูญ และองค์กรตามรัฐธรรมนูญ
+civil_commercial,แพ่งและพาณิชย์,Civil and Commercial Law,นิติกรรม สัญญา หนี้ ทรัพย์ ละเมิด และพาณิชย์
+criminal,อาญา,Criminal Law,ความผิด โทษ และหลักความรับผิดทางอาญา
+civil_procedure,วิธีพิจารณาความแพ่ง,Civil Procedure,กระบวนพิจารณาคดีแพ่งและการบังคับคดี
+criminal_procedure,วิธีพิจารณาความอาญา,Criminal Procedure,กระบวนพิจารณาคดีอาญา
+corporate_business,ธุรกิจและบริษัท,Corporate and Business Law,บริษัท หุ้นส่วน หลักทรัพย์ ล้มละลาย และฟื้นฟูกิจการ
+labor_social_security,แรงงานและประกันสังคม,Labor and Social Security,การจ้างงาน คุ้มครองแรงงาน แรงงานสัมพันธ์ และประกันสังคม
+tax,ภาษีอากร,Tax Law,ภาษีเงินได้ ภาษีมูลค่าเพิ่ม ภาษีธุรกิจเฉพาะ และอากร
+administrative,ปกครองและศาลปกครอง,Administrative Law,การใช้อำนาจทางปกครอง คำสั่งทางปกครอง และคดีปกครอง
+land_property,ที่ดินและอสังหาริมทรัพย์,Land and Property,กรรมสิทธิ์ ที่ดิน อาคารชุด และการจดทะเบียนสิทธิ
+family_inheritance,ครอบครัวและมรดก,Family and Inheritance,สมรส หย่า บุตร ผู้เยาว์ และมรดก
+consumer,คุ้มครองผู้บริโภค,Consumer Protection,สิทธิผู้บริโภค สัญญาผู้บริโภค และความรับผิดต่อสินค้า
+intellectual_property,ทรัพย์สินทางปัญญา,Intellectual Property,ลิขสิทธิ์ เครื่องหมายการค้า สิทธิบัตร และความลับทางการค้า
+data_digital,ข้อมูลส่วนบุคคลและดิจิทัล,Data and Digital Law,คอมพิวเตอร์ ข้อมูลส่วนบุคคล และธุรกรรมอิเล็กทรอนิกส์
+environment,สิ่งแวดล้อมและทรัพยากร,Environmental Law,สิ่งแวดล้อม ทรัพยากรธรรมชาติ และมลพิษ
+public_health,สาธารณสุข,Public Health Law,สถานพยาบาล ยา อาหาร และการสาธารณสุข
+transport,ขนส่งและจราจร,Transport and Traffic Law,การขนส่งทางบก ทางน้ำ ทางอากาศ และจราจร
+international,กฎหมายระหว่างประเทศ,International Law,สนธิสัญญา ความร่วมมือ และกฎหมายระหว่างประเทศ
+court_decisions,คำพิพากษาและคำวินิจฉัย,Court Decisions and Rulings,คำพิพากษา คำสั่ง และคำวินิจฉัยจากศาลหรือองค์กรที่มีอำนาจ
