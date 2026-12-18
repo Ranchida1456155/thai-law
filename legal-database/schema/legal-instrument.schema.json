@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/thai-legal-database/legal-instrument.schema.json",
+  "title": "Thai Legal Instrument Metadata",
+  "description": "Metadata record for Thai legislation and subordinate legal instruments. This schema does not itself contain authoritative legal text.",
+  "type": "object",
+  "required": ["record_id", "title_th", "instrument_type", "jurisdiction", "source"],
+  "properties": {
+    "record_id": {"type": "string"},
+    "title_th": {"type": "string"},
+    "title_en": {"type": ["string", "null"]},
+    "instrument_type": {"type": "string", "enum": ["constitution", "organic_act", "code", "act", "emergency_decree", "royal_decree", "ministerial_regulation", "notification", "rule", "order", "treaty", "other"]},
+    "number": {"type": ["string", "null"]},
+    "year_be": {"type": ["integer", "null"]},
+    "promulgation_date": {"type": ["string", "null"], "format": "date"},
+    "effective_date": {"type": ["string", "null"], "format": "date"},
+    "repeal_date": {"type": ["string", "null"], "format": "date"},
+    "status": {"type": "string", "enum": ["unknown", "in_force", "partially_repealed", "repealed", "superseded", "draft"]},
+    "subject_tags": {"type": "array", "items": {"type": "string"}},
+    "amends": {"type": "array", "items": {"type": "string"}},
+    "amended_by": {"type": "array", "items": {"type": "string"}},
+    "repeals": {"type": "array", "items": {"type": "string"}},
+    "source": {
+      "type": "object",
+      "required": ["publisher", "url", "accessed_at", "source_type"],
+      "properties": {
+        "publisher": {"type": "string"},
+        "url": {"type": "string", "format": "uri"},
+        "accessed_at": {"type": "string", "format": "date"},
+        "source_type": {"type": "string", "enum": ["official_gazette", "government_agency", "court", "parliament", "official_database", "secondary_copy"]},
+        "document_checksum_sha256": {"type": ["string", "null"]},
+        "notes": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "text_format": {"type": ["string", "null"], "enum": ["html", "pdf", "docx", "txt", "xml", "ocr", null]},
+    "text_verified": {"type": "boolean", "default": false},
+    "last_verified_at": {"type": ["string", "null"], "format": "date"},
+    "verification_notes": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}
