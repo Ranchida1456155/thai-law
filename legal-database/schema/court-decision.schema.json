@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/thai-legal-database/court-decision.schema.json",
+  "title": "Thai Court Decision Metadata",
+  "description": "Metadata for judgments, orders, and decisions. Publication and access restrictions must be checked for each source.",
+  "type": "object",
+  "required": ["record_id", "court", "decision_type", "source"],
+  "properties": {
+    "record_id": {"type": "string"},
+    "court": {"type": "string"},
+    "decision_type": {"type": "string", "enum": ["judgment", "order", "constitutional_ruling", "administrative_court_ruling", "other"]},
+    "case_number": {"type": ["string", "null"]},
+    "black_case_number": {"type": ["string", "null"]},
+    "red_case_number": {"type": ["string", "null"]},
+    "decision_number": {"type": ["string", "null"]},
+    "year_be": {"type": ["integer", "null"]},
+    "decision_date": {"type": ["string", "null"], "format": "date"},
+    "subject_tags": {"type": "array", "items": {"type": "string"}},
+    "statutes_cited": {"type": "array", "items": {"type": "string"}},
+    "summary_th": {"type": ["string", "null"]},
+    "source": {
+      "type": "object",
+      "required": ["publisher", "url", "accessed_at"],
+      "properties": {
+        "publisher": {"type": "string"},
+        "url": {"type": "string", "format": "uri"},
+        "accessed_at": {"type": "string", "format": "date"},
+        "source_type": {"type": "string", "enum": ["court_official", "government_agency", "secondary_copy"]},
+        "document_checksum_sha256": {"type": ["string", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "publication_status": {"type": "string", "enum": ["public", "restricted", "redacted", "unknown"]},
+    "text_verified": {"type": "boolean", "default": false},
+    "verification_notes": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}
